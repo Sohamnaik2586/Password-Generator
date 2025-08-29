@@ -39,5 +39,5 @@ It generates secure passwords based on user preferences like length, uppercase, 
 
 ### Clone Repository  
 ```bash
-git clone https://github.com/<your-username>/password-generator.git
+git clone https://github.com/sohamnaik2586/password-generator.git
 cd password-generator
